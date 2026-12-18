@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Оставьте заявку в ShopProject: укажите имя, e-mail, телефон, дату связи, тему и комментарий. Адаптивная форма с проверкой полей.">
+  <meta name="author" content="Давыдов Елисей Александрович">
+  <meta name="theme-color" content="#0a2b55">
+  <title>Оформление заявки — ShopProject</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner container">
+      <a class="site-logo" href="index.html" aria-label="ShopProject — на главную">
+        <span class="site-logo__mark" aria-hidden="true">S</span>
+        <span class="site-logo__text" aria-hidden="true">Shop<span class="site-logo__accent">Project</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Открыть меню" data-nav-toggle hidden>
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Основная навигация" data-nav>
+        <ul class="site-nav__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="order.html" aria-current="page">Оформление заявки</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <nav class="breadcrumbs container" aria-label="Хлебные крошки">
+      <ol>
+        <li><a href="index.html">Главная</a></li>
+        <li aria-current="page">Оформление заявки</li>
+      </ol>
+    </nav>
+
+    <header class="page-hero">
+      <p class="page-hero__eyebrow">Онлайн-заявка</p>
+      <h1>Оформление заявки</h1>
+      <p class="page-hero__lead">Оставьте контакты и расскажите, какой товар вас интересует. Поля со звёздочкой обязательны — форма подскажет, если что-то нужно исправить.</p>
+    </header>
+
+    <div class="order-layout container">
+      <section class="order-card" aria-labelledby="order-form-title">
+        <h2 class="order-card__title" id="order-form-title">Детали заявки</h2>
+        <p class="order-card__intro">Выбранный товар можно изменить в каталоге, а тему заявки — в форме ниже.</p>
+
+        <p class="success-message success-message--inline" id="success-message" role="status" hidden>Форма успешно отправлена!</p>
+
+        <form class="order-form" id="order-form" action="#" method="post" novalidate>
+          <input id="selected-product" name="selected-product" type="hidden">
+
+          <p class="order-form__summary">
+            <span>Выбранный товар:</span>
+            <strong id="selected-product-title">не выбран</strong>
+          </p>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="order-name">Имя <span aria-hidden="true">*</span></label>
+              <input id="order-name" name="name" type="text" placeholder="Введите ваше имя" minlength="2" autocomplete="given-name" required>
+            </div>
+
+            <div class="form-field">
+              <label for="order-email">E-mail <span aria-hidden="true">*</span></label>
+              <input id="order-email" name="email" type="email" placeholder="example@mail.ru" autocomplete="email" required>
+            </div>
+
+            <div class="form-field">
+              <label for="order-phone">Телефон <span aria-hidden="true">*</span></label>
+              <input id="order-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" aria-describedby="order-phone-hint" pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" required>
+              <small id="order-phone-hint">Формат: +7 (900) 000-00-00</small>
+            </div>
+
+            <div class="form-field">
+              <label for="order-date">Дата связи</label>
+              <input id="order-date" name="date" type="date">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="order-topic">Тема заявки <span aria-hidden="true">*</span></label>
+            <select id="order-topic" name="topic" required>
+              <option value="">Выберите тему</option>
+              <option value="product">Заказ товара</option>
+              <option value="consultation">Консультация</option>
+              <option value="delivery">Доставка</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="order-comment">Комментарий</label>
+            <textarea id="order-comment" name="comment" rows="4" placeholder="Укажите модель, цвет или удобное время звонка"></textarea>
+          </div>
+
+          <div class="form-field form-field--checkbox">
+            <label for="order-agreement">
+              <input id="order-agreement" name="agreement" type="checkbox" required>
+              <span>Я согласен на обработку данных <span aria-hidden="true">*</span></span>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit">Отправить заявку</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="order-info" aria-labelledby="order-info-title">
+        <p class="order-info__eyebrow">Шаг за шагом</p>
+        <h2 id="order-info-title">Как проходит оформление</h2>
+        <ol class="order-steps">
+          <li><strong>Выбираете товар.</strong> Можно прийти из каталога или карточки товара — он подставится в заявку.</li>
+          <li><strong>Оставляете контакты.</strong> Удобные способ связи и дата, когда вам можно позвонить.</li>
+          <li><strong>Уточняем детали.</strong> В рамках учебного проекта данные никуда не отправляются — форма работает на стороне браузера.</li>
+        </ol>
+        <p class="order-info__help">Остались вопросы? <a href="contacts.html">Напишите нам</a> или вернитесь в <a href="catalog.html">каталог</a>.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner container">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="index.html">ShopProject</a>
+        <p>Учебный интернет-магазин для продуктивного дня.</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="order.html">Заявка</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="site-footer__meta">
+        <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+        <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

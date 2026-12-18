@@ -3,32 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ShopProject — учебный интернет-магазин: стартовая страница, подборка популярных товаров и форма заявки.">
-  <title>Учебный интернет-магазин — ShopProject</title>
+  <meta name="description" content="ShopProject — адаптивный учебный интернет-магазин: каталог товаров для учёбы и работы, онлайн-заявка и контакты.">
+  <meta name="author" content="Давыдов Елисей Александрович">
+  <meta name="theme-color" content="#0a2b55">
+  <title>ShopProject — учебный интернет-магазин</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
   <script src="js/main.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <div class="site-header">
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner container">
       <a class="site-logo" href="index.html" aria-label="ShopProject — на главную">
         <span class="site-logo__mark" aria-hidden="true">S</span>
         <span class="site-logo__text" aria-hidden="true">Shop<span class="site-logo__accent">Project</span></span>
       </a>
 
-      <nav class="site-nav" aria-label="Основная навигация">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Открыть меню" data-nav-toggle hidden>
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Основная навигация" data-nav>
         <ul class="site-nav__list">
-          <li><a href="index.html" aria-current="page">Главная</a></li>
-          <li><a href="#popular">Популярные товары</a></li>
-          <li><a href="#advantages">Преимущества</a></li>
-          <li><a href="#contacts">Контакты</a></li>
+            <li><a href="index.html" aria-current="page">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="order.html">Оформление заявки</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__content">
         <p class="hero__eyebrow">Учебный проект · витрина 2026</p>
@@ -39,18 +49,19 @@
           интернет-магазина или каталога услуг.
         </p>
         <div class="hero__actions">
-          <a class="button" href="#popular">
-            Перейти к товарам
-            <span class="button__arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="button button--ghost" href="#advantages">О проекте</a>
+          <a class="button" href="#popular">Перейти к товарам <span class="button__arrow" aria-hidden="true">→</span></a>
+          <a class="button button--ghost" href="catalog.html">Открыть каталог</a>
         </div>
       </div>
 
       <div class="hero__visual" aria-hidden="true">
         <figure class="hero__feature">
           <div class="hero__feature-media">
-            <img src="images/product-headphones.svg" alt="" width="800" height="600">
+            <picture class="hero__picture">
+                <source type="image/avif" srcset="images/responsive/aura-480.avif 480w, images/responsive/aura-800.avif 800w, images/responsive/aura-1200.avif 1200w" sizes="(max-width: 1023px) calc(100vw - 80px), 350px">
+                <source type="image/webp" srcset="images/responsive/aura-480.webp 480w, images/responsive/aura-800.webp 800w, images/responsive/aura-1200.webp 1200w" sizes="(max-width: 1023px) calc(100vw - 80px), 350px">
+                <img src="images/responsive/aura-800.jpg" srcset="images/responsive/aura-480.jpg 480w, images/responsive/aura-800.jpg 800w, images/responsive/aura-1200.jpg 1200w" sizes="(max-width: 1023px) calc(100vw - 80px), 350px" alt="" width="800" height="600" loading="eager" decoding="async" fetchpriority="high">
+              </picture>
           </div>
           <figcaption class="hero__feature-caption">
             <div>
@@ -77,8 +88,8 @@
       <ul class="advantages-list">
         <li>Понятная HTML-структура</li>
         <li>Семантические блоки страницы</li>
-        <li>Подключение внешнего CSS-файла</li>
-        <li>Подготовка к разработке многостраничного сайта</li>
+        <li>Адаптивная вёрстка для разных экранов</li>
+        <li>Доступный интерфейс для всех пользователей</li>
       </ul>
     </section>
 
@@ -91,10 +102,14 @@
         <p class="section__note">Три предмета, которые помогают учиться и работать с удовольствием.</p>
       </div>
 
-      <div class="product-grid">
+      <div class="product-grid product-grid--home">
         <article class="product-card">
           <div class="product-card__media">
-            <img src="images/product-headphones.svg" alt="Беспроводные наушники Aura One" width="800" height="600">
+            <picture class="product-card__picture">
+                <source type="image/avif" srcset="images/responsive/aura-480.avif 480w, images/responsive/aura-800.avif 800w, images/responsive/aura-1200.avif 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px">
+                <source type="image/webp" srcset="images/responsive/aura-480.webp 480w, images/responsive/aura-800.webp 800w, images/responsive/aura-1200.webp 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px">
+                <img src="images/responsive/aura-800.jpg" srcset="images/responsive/aura-480.jpg 480w, images/responsive/aura-800.jpg 800w, images/responsive/aura-1200.jpg 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px" alt="Беспроводные наушники Aura One с мягкими амбушюрами" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
             <span class="product-card__badge">Хит</span>
           </div>
           <div class="product-card__body">
@@ -102,15 +117,19 @@
             <h3>Наушники Aura One</h3>
             <p class="product-card__description">Мягкие амбушюры, чистый звук и до 30 часов автономности.</p>
             <p class="product-card__price"><span class="product-card__price-label">Цена:</span> 4 990 руб.</p>
-            <button class="button product-card__button" type="button" data-product="Наушники Aura One" aria-label="Заказать: Наушники Aura One">
-              Заказать
-            </button>
+            <div class="product-card__actions">
+                <button class="button product-card__button" type="button" data-product="Наушники Aura One" aria-label="Заказать: Наушники Aura One">Заказать</button>
+            </div>
           </div>
         </article>
 
         <article class="product-card">
           <div class="product-card__media">
-            <img src="images/product-keyboard.svg" alt="Механическая клавиатура KeyLite 75" width="800" height="600">
+            <picture class="product-card__picture">
+                <source type="image/avif" srcset="images/responsive/keylite-480.avif 480w, images/responsive/keylite-800.avif 800w, images/responsive/keylite-1200.avif 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px">
+                <source type="image/webp" srcset="images/responsive/keylite-480.webp 480w, images/responsive/keylite-800.webp 800w, images/responsive/keylite-1200.webp 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px">
+                <img src="images/responsive/keylite-800.jpg" srcset="images/responsive/keylite-480.jpg 480w, images/responsive/keylite-800.jpg 800w, images/responsive/keylite-1200.jpg 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px" alt="Механическая клавиатура KeyLite 75 с разноцветными клавишами" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
             <span class="product-card__badge">Новинка</span>
           </div>
           <div class="product-card__body">
@@ -118,15 +137,19 @@
             <h3>Клавиатура KeyLite 75</h3>
             <p class="product-card__description">Компактный механический корпус и приятная печать для учёбы и работы.</p>
             <p class="product-card__price"><span class="product-card__price-label">Цена:</span> 6 490 руб.</p>
-            <button class="button product-card__button" type="button" data-product="Клавиатура KeyLite 75" aria-label="Заказать: Клавиатура KeyLite 75">
-              Заказать
-            </button>
+            <div class="product-card__actions">
+                <button class="button product-card__button" type="button" data-product="Клавиатура KeyLite 75" aria-label="Заказать: Клавиатура KeyLite 75">Заказать</button>
+            </div>
           </div>
         </article>
 
         <article class="product-card">
           <div class="product-card__media">
-            <img src="images/product-lamp.svg" alt="Настольная лампа Lumo Mini" width="800" height="600">
+            <picture class="product-card__picture">
+                <source type="image/avif" srcset="images/responsive/lumo-480.avif 480w, images/responsive/lumo-800.avif 800w, images/responsive/lumo-1200.avif 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px">
+                <source type="image/webp" srcset="images/responsive/lumo-480.webp 480w, images/responsive/lumo-800.webp 800w, images/responsive/lumo-1200.webp 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px">
+                <img src="images/responsive/lumo-800.jpg" srcset="images/responsive/lumo-480.jpg 480w, images/responsive/lumo-800.jpg 800w, images/responsive/lumo-1200.jpg 1200w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 32px), 360px" alt="Настольная лампа Lumo Mini с тёплым жёлтым светом" width="800" height="600" loading="lazy" decoding="async">
+              </picture>
             <span class="product-card__badge">Для стола</span>
           </div>
           <div class="product-card__body">
@@ -134,36 +157,47 @@
             <h3>Лампа Lumo Mini</h3>
             <p class="product-card__description">Три сценария света и плавная регулировка яркости для рабочего стола.</p>
             <p class="product-card__price"><span class="product-card__price-label">Цена:</span> 2 990 руб.</p>
-            <button class="button product-card__button" type="button" data-product="Лампа Lumo Mini" aria-label="Заказать: Лампа Lumo Mini">
-              Заказать
-            </button>
+            <div class="product-card__actions">
+                <button class="button product-card__button" type="button" data-product="Лампа Lumo Mini" aria-label="Заказать: Лампа Lumo Mini">Заказать</button>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
     <aside class="aside-info" aria-labelledby="students-title">
-      <p class="aside-info__eyebrow">Заглянем в будущее</p>
+      <p class="aside-info__eyebrow">Проект растёт</p>
       <h2 id="students-title">Информация для студентов</h2>
       <p class="aside-info__text">
-        На следующих практических занятиях этот проект будет расширяться:
-        появятся формы, модальное окно, дополнительные страницы, Flex/Grid,
-        БЭМ-структура и адаптивная версия сайта.
+        В этой версии проект стал многостраничным: главная, каталог, карточка товара,
+        заявка и контакты. Адаптивные стили вынесены в отдельный файл
+        <code>responsive.css</code>, а интерфейс проверен на ширинах от 360 до 1440 пикселей.
       </p>
     </aside>
   </main>
 
-  <footer id="contacts">
-    <div class="site-footer">
+  <footer class="site-footer">
+    <div class="site-footer__inner container">
       <div class="site-footer__brand">
-        <span class="site-footer__name">ShopProject</span>
-        <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+        <a class="site-footer__logo" href="index.html">ShopProject</a>
+        <p>Учебный интернет-магазин для продуктивного дня.</p>
       </div>
-      <p class="site-footer__discipline">Дисциплина: Фронтенд и бэкенд разработка</p>
+
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="order.html">Заявка</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="site-footer__meta">
+        <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+        <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+      </div>
     </div>
   </footer>
 
-  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-dialog-title">
+  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-dialog-title" aria-describedby="order-dialog-summary">
     <div class="order-dialog__header">
       <p class="order-dialog__eyebrow">ShopProject · заявка</p>
       <h2 id="order-dialog-title">Оформление заявки</h2>
@@ -172,7 +206,7 @@
     <form class="order-form" id="order-form" action="#" method="post" novalidate>
       <input id="selected-product" name="selected-product" type="hidden">
 
-      <p class="order-form__summary">
+      <p class="order-form__summary" id="order-dialog-summary">
         <span>Выбранный товар:</span>
         <strong id="selected-product-title">не выбран</strong>
       </p>
@@ -180,51 +214,23 @@
       <div class="form-grid">
         <div class="form-field">
           <label for="order-name">Имя</label>
-          <input
-            id="order-name"
-            name="name"
-            type="text"
-            placeholder="Введите ваше имя"
-            minlength="2"
-            autocomplete="given-name"
-            required
-          >
+          <input id="order-name" name="name" type="text" placeholder="Введите ваше имя" minlength="2" autocomplete="given-name" required>
         </div>
 
         <div class="form-field">
           <label for="order-email">E-mail</label>
-          <input
-            id="order-email"
-            name="email"
-            type="email"
-            placeholder="example@mail.ru"
-            autocomplete="email"
-            required
-          >
+          <input id="order-email" name="email" type="email" placeholder="example@mail.ru" autocomplete="email" required>
         </div>
 
         <div class="form-field">
           <label for="order-phone">Телефон</label>
-          <input
-            id="order-phone"
-            name="phone"
-            type="tel"
-            inputmode="tel"
-            autocomplete="tel"
-            placeholder="+7 (900) 000-00-00"
-            pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$"
-            required
-          >
-          <small>Формат: +7 (900) 000-00-00</small>
+          <input id="order-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" aria-describedby="order-phone-hint" pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" required>
+          <small id="order-phone-hint">Формат: +7 (900) 000-00-00</small>
         </div>
 
         <div class="form-field">
           <label for="order-date">Дата связи</label>
-          <input
-            id="order-date"
-            name="date"
-            type="date"
-          >
+          <input id="order-date" name="date" type="date">
         </div>
       </div>
 
@@ -240,22 +246,12 @@
 
       <div class="form-field">
         <label for="order-comment">Комментарий</label>
-        <textarea
-          id="order-comment"
-          name="comment"
-          rows="4"
-          placeholder="Укажите дополнительную информацию"
-        ></textarea>
+        <textarea id="order-comment" name="comment" rows="4" placeholder="Укажите дополнительную информацию"></textarea>
       </div>
 
       <div class="form-field form-field--checkbox">
         <label for="order-agreement">
-          <input
-            id="order-agreement"
-            name="agreement"
-            type="checkbox"
-            required
-          >
+          <input id="order-agreement" name="agreement" type="checkbox" required>
           <span>Я согласен на обработку данных</span>
         </label>
       </div>
@@ -267,6 +263,6 @@
     </form>
   </dialog>
 
-  <p class="success-message" id="success-message" role="status" hidden>Форма успешно отправлена!</p>
+  <p class="success-message success-message--toast" id="success-message" role="status" hidden>Форма успешно отправлена!</p>
 </body>
 </html>

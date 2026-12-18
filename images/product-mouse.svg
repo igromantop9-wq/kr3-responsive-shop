@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Беспроводная мышь Glide M2</title>
+  <desc id="desc">Эргономичная тёмно-синяя беспроводная мышь с золотистым колесом прокрутки на светло-сиреневом фоне.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2efff"/><stop offset="1" stop-color="#d8d0ff"/></linearGradient>
+    <radialGradient id="halo" cx="50%" cy="45%" r="58%"><stop offset="0" stop-color="#fff" stop-opacity=".92"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#345582"/><stop offset=".42" stop-color="#162e50"/><stop offset="1" stop-color="#091a31"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#75b9ff"/><stop offset="1" stop-color="#2e79e1"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#ffb23f"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.4" fill="#fff" opacity=".66"/></pattern>
+    <filter id="shadow" x="-35%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="22" stdDeviation="17" flood-color="#28205f" flood-opacity=".28"/></filter>
+    <filter id="blur" x="-30%" y="-120%" width="160%" height="340%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="654" cy="92" r="160" fill="#fff" opacity=".25"/>
+  <circle cx="92" cy="510" r="212" fill="#a994ff" opacity=".22"/>
+  <rect x="64" y="60" width="132" height="122" rx="27" fill="url(#dots)"/>
+  <circle cx="400" cy="288" r="260" fill="url(#halo)"/>
+  <g fill="#ffb23f" opacity=".8">
+    <path d="M620 327l7 18 18 7-18 7-7 18-7-18-18-7 18-7z"/>
+    <circle cx="668" cy="405" r="6"/><circle cx="651" cy="454" r="3.5"/>
+  </g>
+  <g fill="#7e6bd4" opacity=".42"><circle cx="169" cy="387" r="5"/><circle cx="149" cy="408" r="3.5"/><circle cx="132" cy="364" r="3"/></g>
+  <ellipse cx="400" cy="511" rx="172" ry="23" fill="#2f256c" opacity=".23" filter="url(#blur)"/>
+  <g transform="rotate(12 400 300)" filter="url(#shadow)">
+    <rect x="266" y="104" width="268" height="398" rx="134" fill="url(#rim)"/>
+    <rect x="270" y="108" width="260" height="387" rx="130" fill="url(#shell)"/>
+    <path d="M400 112v152" stroke="#071729" stroke-width="5" opacity=".85"/>
+    <path d="M306 183c26-50 64-75 94-75s68 25 94 75" fill="none" stroke="#8fd0ff" stroke-opacity=".25" stroke-width="8" stroke-linecap="round"/>
+    <rect x="374" y="160" width="52" height="102" rx="26" fill="#071729"/>
+    <rect x="383" y="169" width="34" height="82" rx="17" fill="url(#gold)"/>
+    <path d="M392 184v52M400 180v60M408 184v52" stroke="#8e5410" stroke-opacity=".4" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="278" y="249" width="22" height="60" rx="11" fill="url(#gold)" opacity=".88"/>
+    <circle cx="400" cy="411" r="25" fill="#0a1c33" stroke="#74b6ef" stroke-opacity=".32" stroke-width="2"/>
+    <path d="M400 398l5 9 10 1-8 7 2 10-9-5-9 5 2-10-8-7 10-1z" fill="#ffcf6e" opacity=".9"/>
+    <path d="M306 440c32 26 156 26 188 0" fill="none" stroke="#8ed2ff" stroke-opacity=".18" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(608 267) rotate(16)" filter="url(#shadow)">
+    <rect x="0" y="0" width="58" height="30" rx="12" fill="#1c3558"/>
+    <rect x="8" y="7" width="34" height="16" rx="8" fill="#7fc3ff" opacity=".8"/>
+    <circle cx="46" cy="15" r="3.5" fill="#ffcf6e"/>
+  </g>
+</svg>
