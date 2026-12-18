@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Беспроводные наушники Aura One</title>
+  <desc id="desc">Тёмно-синие полноразмерные наушники с мягкими амбушюрами на светлом голубом фоне.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6f1ff"/>
+      <stop offset="1" stop-color="#bed8fb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="44%" r="58%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#29496f"/>
+      <stop offset=".45" stop-color="#142b49"/>
+      <stop offset="1" stop-color="#0b1b32"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#29496f"/>
+      <stop offset=".5" stop-color="#142b49"/>
+      <stop offset="1" stop-color="#0b1b32"/>
+    </linearGradient>
+    <linearGradient id="cushion" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4d7eb5"/>
+      <stop offset="1" stop-color="#1c3e67"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="1" stop-color="#ffb23f"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#12315f" flood-opacity=".24"/>
+    </filter>
+    <filter id="blur" x="-30%" y="-100%" width="160%" height="300%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.4" fill="#ffffff" opacity=".62"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="651" cy="86" r="152" fill="#ffffff" opacity=".28"/>
+  <circle cx="62" cy="522" r="204" fill="#7cb5ff" opacity=".24"/>
+  <rect x="58" y="56" width="158" height="132" rx="28" fill="url(#dots)"/>
+  <circle cx="400" cy="286" r="252" fill="url(#glow)"/>
+
+  <g fill="#e9f4ff" opacity=".75">
+    <path d="M627 330l7 19 19 7-19 7-7 19-7-19-19-7 19-7z"/>
+    <circle cx="683" cy="405" r="7"/>
+    <circle cx="670" cy="462" r="4"/>
+  </g>
+
+  <ellipse cx="400" cy="503" rx="202" ry="25" fill="#143667" opacity=".22" filter="url(#blur)"/>
+
+  <g filter="url(#shadow)">
+    <path d="M238 354C238 142 562 142 562 354" fill="none" stroke="url(#band)" stroke-width="54" stroke-linecap="round"/>
+    <path d="M261 322C274 184 526 184 539 322" fill="none" stroke="#76a6da" stroke-width="8" stroke-linecap="round" opacity=".46"/>
+
+    <rect x="161" y="306" width="140" height="188" rx="62" fill="url(#cup)"/>
+    <rect x="499" y="306" width="140" height="188" rx="62" fill="url(#cup)"/>
+    <rect x="161" y="306" width="140" height="188" rx="62" fill="none" stroke="#52759d" stroke-width="2" opacity=".5"/>
+    <rect x="499" y="306" width="140" height="188" rx="62" fill="none" stroke="#52759d" stroke-width="2" opacity=".5"/>
+
+    <rect x="184" y="329" width="94" height="142" rx="45" fill="url(#cushion)"/>
+    <rect x="522" y="329" width="94" height="142" rx="45" fill="url(#cushion)"/>
+    <rect x="195" y="349" width="12" height="102" rx="6" fill="#b9dcff" opacity=".26"/>
+    <rect x="593" y="349" width="12" height="102" rx="6" fill="#b9dcff" opacity=".26"/>
+
+    <rect x="203" y="341" width="56" height="23" rx="11.5" fill="url(#gold)"/>
+    <rect x="541" y="341" width="56" height="23" rx="11.5" fill="url(#gold)"/>
+    <circle cx="218" cy="462" r="4.5" fill="#7ec8ff"/>
+    <circle cx="582" cy="462" r="4.5" fill="#7ec8ff"/>
+  </g>
+
+  <g fill="#18365f" opacity=".48">
+    <circle cx="104" cy="478" r="5"/>
+    <circle cx="121" cy="478" r="5" opacity=".62"/>
+    <circle cx="138" cy="478" r="5" opacity=".35"/>
+  </g>
+</svg>

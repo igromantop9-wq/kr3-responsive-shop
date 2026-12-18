@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Настольная лампа Lumo Mini</title>
+  <desc id="desc">Настольная лампа глубокого бирюзового цвета с тёплым жёлтым светом на мятном фоне.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5fbf2"/>
+      <stop offset="1" stop-color="#b5ecdb"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="43%" r="57%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a727a"/>
+      <stop offset=".42" stop-color="#154652"/>
+      <stop offset="1" stop-color="#0a2b36"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a727a"/>
+      <stop offset=".5" stop-color="#174854"/>
+      <stop offset="1" stop-color="#0b2d38"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a727a"/>
+      <stop offset=".5" stop-color="#154652"/>
+      <stop offset="1" stop-color="#0a2b36"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe17d" stop-opacity=".7"/>
+      <stop offset=".6" stop-color="#ffec9d" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#fff5bd" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="bulb" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fffbd9"/>
+      <stop offset=".5" stop-color="#ffe17d"/>
+      <stop offset="1" stop-color="#ffc847" stop-opacity=".3"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.4" fill="#ffffff" opacity=".7"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#0a4a50" flood-opacity=".24"/>
+    </filter>
+    <filter id="blur" x="-40%" y="-150%" width="180%" height="400%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="92" r="156" fill="#ffffff" opacity=".28"/>
+  <circle cx="82" cy="510" r="212" fill="#72d8bd" opacity=".24"/>
+  <rect x="60" y="58" width="132" height="118" rx="28" fill="url(#dots)"/>
+  <circle cx="400" cy="288" r="262" fill="url(#halo)"/>
+
+  <g fill="#fff9d9" opacity=".82">
+    <path d="M622 307l7 19 19 7-19 7-7 19-7-19-19-7 19-7z"/>
+    <circle cx="674" cy="381" r="6"/>
+    <circle cx="659" cy="430" r="3.5"/>
+  </g>
+
+  <path d="M237 272L158 486H642L563 272Z" fill="url(#light)" filter="url(#soft)"/>
+  <ellipse cx="400" cy="484" rx="218" ry="31" fill="#ffe38a" opacity=".52" filter="url(#blur)"/>
+
+  <ellipse cx="400" cy="504" rx="190" ry="22" fill="#0c5157" opacity=".22" filter="url(#blur)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="385" y="258" width="30" height="208" rx="15" fill="url(#stem)"/>
+    <rect x="390" y="284" width="5" height="156" rx="2.5" fill="#9be7dd" opacity=".23"/>
+
+    <rect x="292" y="452" width="216" height="45" rx="22.5" fill="url(#base)"/>
+    <rect x="319" y="458" width="162" height="4" rx="2" fill="#8edbd1" opacity=".38"/>
+    <circle cx="470" cy="474.5" r="6" fill="#ffd166"/>
+    <circle cx="470" cy="474.5" r="11" fill="none" stroke="#ffd166" stroke-opacity=".38" stroke-width="2"/>
+
+    <ellipse cx="400" cy="279" rx="160" ry="26" fill="#ffe17d" opacity=".95" filter="url(#soft)"/>
+    <ellipse cx="400" cy="278" rx="111" ry="15" fill="url(#bulb)"/>
+
+    <path d="M225 276C225 100 575 100 575 276Z" fill="url(#shade)"/>
+    <path d="M250 262C262 136 538 136 550 262" fill="none" stroke="#8edbd1" stroke-width="7" stroke-linecap="round" opacity=".38"/>
+    <rect x="230" y="262" width="340" height="24" rx="12" fill="#0b2e3a"/>
+    <rect x="247" y="267" width="306" height="4" rx="2" fill="#8edbd1" opacity=".28"/>
+    <circle cx="400" cy="125" r="15" fill="#1c5964" stroke="#75c7bf" stroke-width="4"/>
+    <path d="M284 223C300 171 346 145 389 142" fill="none" stroke="#77c4ca" stroke-width="11" stroke-linecap="round" opacity=".22"/>
+  </g>
+</svg>
